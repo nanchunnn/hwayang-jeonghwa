@@ -9,4 +9,4 @@
 
 **장소** 정화예술대학교 대학로캠퍼스 정화1관 B2 공연장
 
-공연 리플렛: https://eojincanada-sketch.github.io/hwayang-jeonghwa/
+공연 리플렛: https://nanchunnn.github.io/hwayang-jeonghwa/
